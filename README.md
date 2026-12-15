@@ -24,7 +24,7 @@ Numa sexta-feira às 17h, a desenvolvedora **Lia** e seu assistente robô **Byte
 ## Gestão do projeto
 - Product Backlog: [Issues](https://github.com/calebvbc/hq-bug-da-sexta/issues) e [backlog.md](backlog.md)
 - Sprint Backlogs: [Milestones](https://github.com/calebvbc/hq-bug-da-sexta/milestones) e pasta [sprints/](sprints/)
-- Kanban: GitHub Projects — LINK-DO-PROJECT
+- Kanban: GitHub Projects — https://github.com/users/calebvbc/projects/1
 - Roteiro quadro a quadro e prompts: [roteiro.md](roteiro.md)
 - HQ final: [hq/HQ-O-Bug-da-Sexta-Feira.pdf](hq/HQ-O-Bug-da-Sexta-Feira.pdf) e imagens em [quadros/](quadros/)
 
