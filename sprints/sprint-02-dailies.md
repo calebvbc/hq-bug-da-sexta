@@ -2,7 +2,7 @@
 
 **Projeto:** HQ "O Bug da Sexta-Feira" · **Aluno:** Caleb Henrique · **Equipe:** Commit Criativo (individual)
 
-**Formato escolhido:** como o projeto é individual, fiz a daily como um registro escrito de cerca de 5 minutos no início de cada dia de trabalho, em comentários na issue "Daily — Sprint 02" do GitHub, respondendo às três perguntas do Scrum. Os prints anexos mostram esses registros.
+**Formato escolhido:** como o projeto é individual, registrei as dailies como comentários nas issues "Daily — Sprint 02" do GitHub, respondendo às três perguntas do Scrum (o que fiz, o que farei, impedimentos). Os prints anexos mostram esses registros.
 
 ## Daily 1
 - **O que fiz desde a última daily:** Fechei a sinopse e a ficha dos personagens na sprint anterior.
