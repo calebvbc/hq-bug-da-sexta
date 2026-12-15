@@ -1,0 +1,50 @@
+[
+ [
+  "Sexta-feira, 17h.",
+  "LIA: Pronto, Byte! Última tarefa do sprint entregue. Fim de semana, aí vou eu!"
+ ],
+ [
+  "De repente...",
+  "BYTE: Lia... o sistema de matrículas da escola caiu! Está chovendo mensagem de erro!"
+ ],
+ [
+  "",
+  "BYTE: Solução rápida: a gente sobe uma correção qualquer direto em produção! Agora!\nLIA: Calma, Byte. Deploy no desespero na sexta à noite é como o bug nasce."
+ ],
+ [
+  "",
+  "LIA: Vamos fazer do jeito certo. Primeiro, organizar: o que está quebrado, o que a gente sabe e o que falta descobrir."
+ ],
+ [
+  "Reunião rápida com o time.",
+  "LIA: Daily extra, gente: 15 minutos. Cada um diz o que viu, o que vai fazer e o que está travando."
+ ],
+ [
+  "",
+  "LIA: Investigar logs, reproduzir o erro, escrever teste... Uma tarefa de cada vez no Kanban.\nBYTE: Eu seguro o post-it!"
+ ],
+ [
+  "",
+  "BYTE: O erro só acontece com quem se matricula depois das 21h...\nLIA: Depois das 21h... fuso horário!"
+ ],
+ [
+  "",
+  "LIA: Achei! O servidor salva a data em UTC e a tela compara com o horário de Brasília. Às 21h já é \"amanhã\" para o servidor!"
+ ],
+ [
+  "",
+  "LIA: Antes de corrigir, um teste automatizado que reproduz o bug. Ficou vermelho... corrigi... agora está verde!\nBYTE: Teste verde é teste feliz!"
+ ],
+ [
+  "Pull request aberto.",
+  "COLEGA: Revisei o código e rodei os testes. Aprovado!\nLIA: Valeu! Revisão em par pega o que a gente sozinho não vê."
+ ],
+ [
+  "Segunda-feira, 9h.",
+  "LIA: Correção testada e revisada. Agora sim: deploy com calma.\nBYTE: Zero erros! Matrículas funcionando!"
+ ],
+ [
+  "Fim.",
+  "LIA: Lição do sprint: pressa não resolve bug. Organização, teste e time resolvem.\nBYTE: E nada de deploy na sexta!"
+ ]
+]
